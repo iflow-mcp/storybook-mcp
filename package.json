@@ -1,5 +1,5 @@
 {
-  "name": "storybook-mcp",
+  "name": "@iflow-mcp/storybook-mcp",
   "version": "1.0.0",
   "main": "index.js",
   "type": "module",
@@ -28,6 +28,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
+    "@storybook/react": "^10.0.6",
     "@types/bun": "^1.2.9",
     "@types/node": "^22.14.1",
     "typescript": "^5.8.3"
